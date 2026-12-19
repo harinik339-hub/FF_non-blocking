@@ -6,7 +6,7 @@ To design and simulate basic flip-flops (SR, D, JK, and T) using blocking statem
 # APPARATUS REQUIRED
 Vivado 2023.1
 Computer with HDL Simulator
-# DESCRIPTION
+# DESCRIPTION 
 Flip-flops are the basic memory elements in sequential circuits.
 In this experiment, different types of flip-flops (SR, D, JK, T) are modeled using behavioral modeling with blocking assignment (=) inside the always block.
 Blocking assignments execute sequentially in the given order, which makes it easier to describe simple synchronous circuits.
